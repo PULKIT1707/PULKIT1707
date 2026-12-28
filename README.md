@@ -3,7 +3,7 @@
 <p align="center">
   <b>Software developer with a data engineer's toolkit.</b><br>
   I'm on my way to building systems that millions of people rely on without ever knowing my name.<br>
-  Data Engineer at AWS, EC2 Core Data · Seattle, WA
+  Software Developer at AWS, EC2 Core · Seattle, WA
 </p>
 
 <p align="center">
