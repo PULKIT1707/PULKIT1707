@@ -3,7 +3,7 @@
 <p align="center">
   <b>Software developer with a data engineer's toolkit.</b><br>
   I'm on my way to building systems that millions of people rely on without ever knowing my name.<br>
-  Software Developer at AWS, EC2 Core · Seattle, WA
+  Data Engineer at AWS, EC2 Core Data · Seattle, WA
 </p>
 
 <p align="center">
@@ -113,7 +113,7 @@ npm install changelui motion react react-dom
 ```
 
 **Built with:** TypeScript, React, Tailwind, Motion<br>
-**[Code](https://github.com/PULKIT1707/ChangelUI)** · **[npm](https://www.npmjs.com/package/changelui)**
+**[Code](https://github.com/PULKIT1707/ChangelUI)** · **[Live demo](https://www.changelui.com)** · **[npm](https://www.npmjs.com/package/changelui)**
 
 </details>
 
@@ -190,14 +190,14 @@ flowchart LR
   subgraph TODAY["Today"]
     direction TB
     A1["EC2 data services, billions of records a day"]
-    B1["ChangelUI on npm"]
+    B1["ChangelUI on npm, with a live demo"]
     C1["OfferWing early build"]
     D1["Batch and near real-time pipelines"]
   end
   subgraph NEXT["Next"]
     direction TB
     A2["Lead the design of a major system"]
-    B2["Public demo, first outside teams"]
+    B2["First outside teams using it"]
     C2["Open to its first job seekers"]
     D2["Go deep on Kafka"]
   end
