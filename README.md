@@ -1,106 +1,67 @@
-<h1 align="center">👋 Hi, I'm Pulkit Srivastava</h1>
+<h1 align="center">Pulkit Srivastava</h1>
 
 <p align="center">
-  <b>Data Scientist | Predictive Analytics | UI/UX & Data Storytelling Enthusiast</b>
+  <b>I'm on my way to building systems that millions of people rely on without ever knowing my name.</b><br>
+  Data Engineer at AWS, EC2 Core Data. Builder of AI agents and open-source tools. Seattle, WA.
+</p>
+
+<p align="center">
+  <a href="https://linkedin.com/in/pulkit-srivastava-in"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square"></a>
+  <a href="mailto:pulkit.s.connect@gmail.com"><img alt="Email" src="https://img.shields.io/badge/Email-C5221F?style=flat-square"></a>
+  <a href="https://www.npmjs.com/package/changelui"><img alt="ChangelUI on npm" src="https://img.shields.io/npm/v/changelui?style=flat-square&label=changelui&color=CB3837"></a>
 </p>
 
 ---
 
-### 🔍 About Me
+## Where I'm headed
 
-I'm a Data Scientist in training with 4+ years of experience in data analytics and UI/UX, specializing in transforming insights into actionable strategies.
+I want to become the engineer teams call when the data is too big, the system is too fragile, or the idea sounds impossible. These are the targets I'm working toward, in public.
 
-- 💼 Ex-Principal Analyst at AB InBev | Ex-Senior Analyst at Accenture
-- ⚙️ Skilled in Python, SQL, Snowflake, Airflow, Scikit-learn & Power BI
-- 📊 Designed and deployed dashboards, predictive models & ETL pipelines
-- 🧠 Certified in SAP Fiori and Business Analytics
+| The summit | Where it starts today |
+|---|---|
+| **Become a Principal Engineer** who sets the direction for planet-scale data platforms | Running EC2 data services that process billions of records a day |
+| **Put ChangelUI in 10,000 production apps** | 65 components, effects and hooks, published on npm |
+| **Make seo-guard a default step in web deploys** | A working CLI and GitHub Action, open source |
+| **Help 100,000 people land a job they love** with OfferWing | An early build with a web app, a Chrome extension and AI agents |
+| **Create a streaming engine other engineers build on** | Batch and near real-time pipelines; going deep on Kafka next |
+| **Give the keynote** on AI agents people can trust with real data | Agents built with scoped access and read-only guardrails |
 
----
+> **House rule:** when I reach a summit, it moves down to "The climb so far" and a higher one takes its place.
 
-## 🚀 Projects
+## The climb so far
 
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <h3>Stock Price Forecasting Pipeline</h3>
-      <img src="https://img.shields.io/badge/Snowflake-56B9EB?logo=snowflake&logoColor=white&style=flat-square"/>
-      <img src="https://img.shields.io/badge/Airflow-017CEE?logo=apacheairflow&logoColor=white&style=flat-square"/>
-      <img src="https://img.shields.io/badge/dbt-FF694B?logo=dbt&logoColor=white&style=flat-square"/>
-      <br>
-      <b>Snowflake, Airflow, dbt, Python</b> – Built and monitored an automated data pipeline for stock price forecasting with 10M+ records, reducing downtime significantly.
-    </td>
-    <td width="50%" valign="top">
-      <h3>Customer Purchase Behavior Prediction</h3>
-      <img src="https://img.shields.io/badge/Scikit--learn-F7931E?logo=scikit-learn&logoColor=white&style=flat-square"/>
-      <img src="https://img.shields.io/badge/Python-14354C?logo=python&logoColor=white&style=flat-square"/>
-      <br>
-      <b>Python, Scikit-learn, Clustering</b> – Built a predictive model and customer segmentation system, improving retention by 12% using Random Forest and K-Means.
-    </td>
-  </tr>
-</table>
+- **Data Engineer, AWS EC2 Core Data:** I own data services end to end, from design to 24/7 on-call. I first joined as a Business Intelligence Engineer Intern, cut monitoring lag by 80%, and came back full time.
+- **Principal Analyst, AB InBev:** I led an 18-person engineering and analytics team, mentored 9 interns, and shipped machine learning models that improved forecast accuracy by 15%.
+- **Application Development Senior Analyst, Accenture:** I was promoted twice in three years on enterprise SAP software, cutting API calls by 30% and response time by 75%.
+- **San Jose State University:** I earned my master's while serving as President of the Indian Students Organization.
+- **Kaggle, Human Protein Atlas:** I trained image models to locate proteins inside cells and placed in the top 30%.
 
----
+**Certifications:** AWS Certified Generative AI Developer – Professional · AWS Certified Cloud Practitioner · SAP Certified Development Associate (SAP Fiori) · NASSCOM Certified Associate Business Analyst
 
-## 🛠️ Tech Stack
+## Things I've built
 
-<b>Languages & Databases</b>
+| Project | What it does | Built with |
+|---|---|---|
+| **[ChangelUI](https://github.com/PULKIT1707/ChangelUI)** · [npm](https://www.npmjs.com/package/changelui) | Accessible React components and motion effects, each importable on its own | TypeScript, React, Tailwind |
+| **[seo-guard](https://github.com/PULKIT1707/seo-guard)** | Fails the build before a deploy wipes out your search traffic | TypeScript, GitHub Actions |
+| **[OfferWing](https://github.com/PULKIT1707/OfferWing)** · [site](https://offer-wing.vercel.app) | Job-search agents that score roles, tailor resumes and find referrals, with you approving every draft | TypeScript, Supabase |
+| **[Pixlog](https://github.com/PULKIT1707/Pixlog)** · [site](https://pixlog-umber.vercel.app) | Draws pixel art on your GitHub contribution graph | Next.js, Supabase |
+| **[Prompt Mentor](https://github.com/PULKIT1707/prompt-mentor)** · [site](https://prompt-mentor.vercel.app) | Builds, scores and repairs prompts for different AI models | Next.js, Supabase |
+| **[SysDesign Mentor](https://github.com/PULKIT1707/SysDesign-Mentor)** | Teaches system design across 93 topics, with AI-written lessons, quizzes and practice exercises | React, TypeScript, Claude, Supabase |
+| **[MIDUS Digital Twin](https://github.com/PULKIT1707/midus-predictive-digital-twin)** | Predicts later-life cognition from 2,735 people's health histories and explains each prediction | Python, Random Forest, SHAP |
+| **[NIH PI Finder](https://github.com/PULKIT1707/nih-reporter-pi)** | Turns noisy federal grant data into a clean list of researchers by topic | FastAPI, React |
 
-![Python](https://img.shields.io/badge/Python-14354C?style=for-the-badge&logo=python&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=postgresql&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![R](https://img.shields.io/badge/R-276DC3?style=for-the-badge&logo=r&logoColor=white)
+## Toolbox
 
-
-<b>Tools & Frameworks</b>
-
-![Power BI](https://img.shields.io/badge/Power%20BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)
-![Tableau](https://img.shields.io/badge/Tableau-E97627?style=for-the-badge&logo=tableau&logoColor=white)
-![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white)
-![Figma](https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-000?style=for-the-badge&logo=github&logoColor=white)
-
-
-<b>Cloud & Data Engineering</b>
-
-![Snowflake](https://img.shields.io/badge/Snowflake-56B9EB?style=for-the-badge&logo=snowflake&logoColor=white)
-![Airflow](https://img.shields.io/badge/Apache%20Airflow-017CEE?style=for-the-badge&logo=apacheairflow&logoColor=white)
-![Superset](https://img.shields.io/badge/Apache%20Superset-3A3A3A?style=for-the-badge)
-![dbt](https://img.shields.io/badge/dbt-FF694B?style=for-the-badge&logo=dbt&logoColor=white)
-
-
-<b>Machine Learning</b>
-
-![Scikit-learn](https://img.shields.io/badge/Scikit--learn-F7931E?style=for-the-badge&logo=scikit-learn&logoColor=white)
-![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
-![Seaborn](https://img.shields.io/badge/Seaborn-0099CC?style=for-the-badge&logoColor=white)
-![Plotly](https://img.shields.io/badge/Plotly-3F4F75?style=for-the-badge&logo=plotly&logoColor=white)
-
+**Languages:** Python, SQL, Java, TypeScript<br>
+**Data:** Spark, Airflow, Snowflake, dbt, Redshift<br>
+**Cloud:** AWS (S3, DynamoDB, Lambda, API Gateway, IAM), Docker<br>
+**AI and ML:** LangChain, OpenAI, Vertex AI, Pinecone, PyTorch, scikit-learn<br>
+**Product:** React, Next.js, FastAPI, Supabase
 
 ---
 
-## 🎓 Education
-
-**San Jose State University**  
-📍 *M.S. in Data Analytics* (Aug 2024 – May 2026)  
-🎓 *GPA: 3.77 / 4.0*
-
-**JSS Academy of Technical Education, Bengaluru**  
-📍 *B.E. in Computer Science and Engineering* (Aug 2015 – May 2019)
-
----
-
-## 📜 Certifications & Recognition
-
-- ✅ **Certified Associate Business Analyst** *(NASSCOM)*
-- ✅ **SAP Certified Development Associate – SAP Fiori Application Developer*
-- 🏆 **Top 15 Finalist** – Protein Atlas Classification (Kaggle)
-- 📢 **Leadership:** Mentored 18+ professionals at AB InBev and led cross-functional analytics teams
-
----
-
-## 📫 Let's Connect
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-blue?logo=linkedin&style=flat-square)](https://linkedin.com/in/pulkit-srivastava-in)  
-[![Email](https://img.shields.io/badge/Gmail-red?logo=gmail&style=flat-square)](mailto:pulkit.s.connect@gmail.com)  
-[![GitHub](https://img.shields.io/badge/GitHub-000?logo=github&style=flat-square)](https://github.com/yourgithubusername)
-
+<p align="center">
+  <b>Working on something that sounds slightly impossible?</b><br>
+  <a href="https://linkedin.com/in/pulkit-srivastava-in">Tell me about it.</a>
+</p>
