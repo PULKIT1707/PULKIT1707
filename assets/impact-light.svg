@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 270" role="img" aria-labelledby="t d" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif">
+<title id="t">What I made faster and lighter</title><desc id="d">Monitoring lag cut 80 percent at AWS. Response time cut 75 percent and API calls cut 30 percent at Accenture.</desc>
+<style>.b{transform-box:fill-box;transform-origin:left;animation:g 1.1s cubic-bezier(.2,.7,.2,1) both}.v{animation:f .5s 1s both}@keyframes g{from{transform:scaleX(0)}}@keyframes f{from{opacity:0}}@media (prefers-reduced-motion:reduce){.b,.v{animation:none}}</style>
+<rect width="800" height="270" rx="10" fill="#ffffff"/>
+<text x="24" y="36" font-size="20" font-weight="600" fill="#191919">What I made faster and lighter</text>
+<text x="24" y="60" font-size="14" fill="#666666">Reduction compared with before my work</text>
+<text x="24" y="100" font-size="15" font-weight="500" fill="#191919">Monitoring lag</text>
+<text x="24" y="118" font-size="13" fill="#666666">AWS EC2 Core Data</text>
+<path class="b" style="animation-delay:0.00s" d="M250 92h372.0a4 4 0 0 1 4 4v14a4 4 0 0 1-4 4h-372.0z" fill="#257de0"/>
+<text class="v" x="636.0" y="109" font-size="16" font-weight="600" fill="#191919">80%</text>
+<text x="24" y="148" font-size="15" font-weight="500" fill="#191919">Response time</text>
+<text x="24" y="166" font-size="13" fill="#666666">Accenture, enterprise SAP apps</text>
+<path class="b" style="animation-delay:0.12s" d="M250 140h348.5a4 4 0 0 1 4 4v14a4 4 0 0 1-4 4h-348.5z" fill="#257de0"/>
+<text class="v" x="612.5" y="157" font-size="16" font-weight="600" fill="#191919">75%</text>
+<text x="24" y="196" font-size="15" font-weight="500" fill="#191919">API calls</text>
+<text x="24" y="214" font-size="13" fill="#666666">Accenture, enterprise SAP apps</text>
+<path class="b" style="animation-delay:0.24s" d="M250 188h137.0a4 4 0 0 1 4 4v14a4 4 0 0 1-4 4h-137.0z" fill="#257de0"/>
+<text class="v" x="401.0" y="205" font-size="16" font-weight="600" fill="#191919">30%</text>
+<path d="M249.5 82V224" stroke="#e4e4e4"/>
+<text x="24" y="254" font-size="12.5" fill="#666666">Each bar is measured against 100%, the level before the change.</text></svg>

@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 318" role="img" aria-labelledby="t d" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif">
+<title id="t">What I write</title><desc id="d">TypeScript 1,376 KB, Python 388 KB, JavaScript 175 KB, SQL 65 KB.</desc>
+<style>.b{transform-box:fill-box;transform-origin:left;animation:g 1.1s cubic-bezier(.2,.7,.2,1) both}.v{animation:f .5s 1s both}@keyframes g{from{transform:scaleX(0)}}@keyframes f{from{opacity:0}}@media (prefers-reduced-motion:reduce){.b,.v{animation:none}}</style>
+<rect width="800" height="318" rx="10" fill="#ffffff"/>
+<text x="24" y="36" font-size="20" font-weight="600" fill="#191919">What I write</text>
+<text x="24" y="60" font-size="14" fill="#666666">Kilobytes of code across 12 public projects</text>
+<text x="24" y="108" font-size="15" font-weight="500" fill="#191919">TypeScript</text>
+<path class="b" style="animation-delay:0.00s" d="M140 92h576.0a4 4 0 0 1 4 4v14a4 4 0 0 1-4 4h-576.0z" fill="#257de0"/>
+<text class="v" x="730.0" y="109" font-size="16" font-weight="600" fill="#191919">1,376</text>
+<text x="24" y="156" font-size="15" font-weight="500" fill="#191919">Python</text>
+<path class="b" style="animation-delay:0.12s" d="M140 140h159.5a4 4 0 0 1 4 4v14a4 4 0 0 1-4 4h-159.5z" fill="#257de0"/>
+<text class="v" x="313.5" y="157" font-size="16" font-weight="600" fill="#191919">388</text>
+<text x="24" y="204" font-size="15" font-weight="500" fill="#191919">JavaScript</text>
+<path class="b" style="animation-delay:0.24s" d="M140 188h69.8a4 4 0 0 1 4 4v14a4 4 0 0 1-4 4h-69.8z" fill="#257de0"/>
+<text class="v" x="223.8" y="205" font-size="16" font-weight="600" fill="#191919">175</text>
+<text x="24" y="252" font-size="15" font-weight="500" fill="#191919">SQL</text>
+<path class="b" style="animation-delay:0.36s" d="M140 236h23.4a4 4 0 0 1 4 4v14a4 4 0 0 1-4 4h-23.4z" fill="#257de0"/>
+<text class="v" x="177.4" y="253" font-size="16" font-weight="600" fill="#191919">65</text>
+<path d="M139.5 82V272" stroke="#e4e4e4"/>
+<text x="24" y="302" font-size="12.5" fill="#666666">December 2026. Leaves out ChangelUI, which at 13.6 MB of TypeScript would dwarf the rest.</text></svg>
