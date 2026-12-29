@@ -1,12 +1,13 @@
 <h1 align="center">Pulkit Srivastava</h1>
 
 <p align="center">
-  <b>Software Development Engineer · Distributed Systems, AWS Infrastructure & Production AI</b>
+  <b>Software Development Engineer with data engineering depth</b><br>
+  Distributed Systems · AWS Infrastructure · Data Pipelines · Production AI
 </p>
 
 <p align="center">
-  6+ years building high-throughput AWS backends, multi-account infrastructure, and authenticated AI systems.<br>
-  Data Engineer @ Amazon Web Services (EC2 Core Data) · Seattle, WA
+  6+ years building high-throughput AWS backends, the data pipelines behind them, and authenticated AI systems.<br>
+  SDE @ Amazon Web Services (EC2 Core Data) · Seattle, WA
 </p>
 
 <p align="center">
@@ -225,20 +226,20 @@ flowchart LR
 
 ### Amazon Web Services (EC2 Core Data)
 
-**Data Engineer** · Jun 2026–Present
+**Software Development Engineer** · Jun 2026–Present
 
 - Built an end-to-end EC2 capacity-utilization platform used by AWS leadership, with `React/TypeScript`, `Python Lambda`, and `AWS CDK` across multiple accounts.
 - Designed an idempotent `S3 → RDS PostgreSQL` ETL pipeline from a written spec, and shipped regional utilization `Glue` jobs and `Airflow` DAGs.
 - Migrated `psycopg2` to pure-Python `pg8000` across service and CDK packages, removing a native-binary Lambda layer.
 - Root-caused a stuck cross-account production deployment: missing NS delegation was blocking ACM validation and orphaning CloudFormation resources.
 
-**BIE Intern** · May–Aug 2025
+**Intern, Data Engineering** · May–Aug 2025
 
 - Built an IAM-scoped backend (`S3`, `DynamoDB`, `API Gateway`) processing billions of EC2 records/day, **cutting monitoring lag 80%** and **improving ETL throughput 60%**.
 
 ### AB InBev
 
-**Principal Analyst** · Jun 2022–Jul 2024
+**Sr. SDE** (official title: Principal Analyst) · Jun 2022–Jul 2024
 
 - Led an 18-person engineering and analytics team across Finance, HR, and Marketing, and mentored 9 interns.
 - Built Random Forest and K-Means models that raised **forecast accuracy 15%** and **segmentation ROI 12%**.
@@ -246,7 +247,7 @@ flowchart LR
 
 ### Accenture
 
-**Application Development Senior Analyst** · Jun 2019–Jun 2022 · Two promotions
+**SDE** (official title: Application Development Senior Analyst) · Jun 2019–Jun 2022 · Two promotions
 
 - Built enterprise web apps and Java modules for SAP, with automated tests.
 - **Cut API calls 30%** and **response time 75%**.
@@ -303,6 +304,6 @@ mindmap
 ```
 
 <p align="center">
-  <b>Hiring for backend, distributed systems, or production AI?</b><br>
+  <b>Hiring an SDE who knows data engineering?</b><br>
   <a href="https://linkedin.com/in/pulkit-srivastava-in">Let's talk on LinkedIn</a>
 </p>
