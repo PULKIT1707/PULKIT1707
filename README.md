@@ -106,7 +106,7 @@ flowchart LR
 
 <br>
 
-65 components, effects and hooks. Import only the ones you use.
+541 components, effects and hooks. Import only the ones you use.
 
 ```sh
 npm install changelui motion react react-dom
