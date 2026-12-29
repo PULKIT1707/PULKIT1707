@@ -130,7 +130,7 @@ flowchart LR
 ```
 
 **Built with:** TypeScript, GitHub Actions<br>
-**[Code](https://github.com/PULKIT1707/seo-guard)**
+**[Code](https://github.com/PULKIT1707/seo-guard)** · **[npm](https://www.npmjs.com/package/seo-guard)**
 
 </details>
 
